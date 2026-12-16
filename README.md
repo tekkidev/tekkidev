@@ -5,8 +5,8 @@
 I work across backend engineering, cloud infrastructure and applied AI,
 from system design to implementation and delivery.
 
-I also build open-source software, including MCP observability tools,
-desktop applications with local AI and Linux packaging.
+I also build open-source software, including tools for monitoring coding agents
+and MCP servers, desktop applications with local AI and Linux packages.
 
 [![Website](https://img.shields.io/badge/Website-vadim.dev-7c3aed?style=flat-square)](https://vadim.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/vadikus/)
@@ -15,6 +15,28 @@ desktop applications with local AI and Linux packaging.
 ## Open-source projects
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+<h3><a href="https://github.com/tekkidev/aum-vscode">Agent Usage Meter for VS Code</a></h3>
+
+<p>Monitor Codex, GitHub Copilot and Claude Code locally in VS Code.
+Explore tool activity, token usage, latency and cache use.</p>
+
+<p>
+<a href="https://marketplace.visualstudio.com/items?itemName=vadikus.agent-usage-meter">
+  <img
+    src="https://img.shields.io/badge/VS%20Marketplace-Install-ed8a29?style=flat-square"
+    alt="Install Agent Usage Meter from Visual Studio Marketplace">
+</a>
+</p>
+
+<a href="https://marketplace.visualstudio.com/items?itemName=vadikus.agent-usage-meter">Install extension</a> ·
+<a href="https://aum.vadim.dev/">Documentation</a> ·
+<a href="https://github.com/tekkidev/aum-vscode">Source</a>
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
