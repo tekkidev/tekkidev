@@ -18,20 +18,18 @@ and MCP servers, desktop applications with local AI and Linux packages.
 <tr>
 <td colspan="2" valign="top">
 
-<h3><a href="https://github.com/tekkidev/aum-vscode">Agent Usage Meter for VS Code</a></h3>
+<h3><a href="https://github.com/tekkidev/aum-vscode">Agent Usage Meter for VS Code and Cursor</a></h3>
 
-<p>Monitor Codex, GitHub Copilot and Claude Code locally in VS Code.
-Explore tool activity, token usage, latency and cache use.</p>
+<p>Monitor Codex, GitHub Copilot, Claude Code and Cursor's agent locally.
+Explore tool activity, reported token usage, latency and cache use.</p>
 
 <p>
-<a href="https://marketplace.visualstudio.com/items?itemName=vadikus.agent-usage-meter">
-  <img
-    src="https://img.shields.io/badge/VS%20Marketplace-Install-ed8a29?style=flat-square"
-    alt="Install Agent Usage Meter from Visual Studio Marketplace">
-</a>
+<a href="https://marketplace.visualstudio.com/items?itemName=vadikus.agent-usage-meter"><img src="https://img.shields.io/badge/VS%20Marketplace-Install-ed8a29?style=flat-square" alt="Install Agent Usage Meter from Visual Studio Marketplace"></a>
+<a href="https://open-vsx.org/extension/vadikus/agent-usage-meter"><img src="https://img.shields.io/badge/Open%20VSX-Install-ac45e7?style=flat-square" alt="Install Agent Usage Meter from Open VSX"></a>
 </p>
 
-<a href="https://marketplace.visualstudio.com/items?itemName=vadikus.agent-usage-meter">Install extension</a> ·
+<a href="https://marketplace.visualstudio.com/items?itemName=vadikus.agent-usage-meter">VS Marketplace</a> ·
+<a href="https://open-vsx.org/extension/vadikus/agent-usage-meter">Open VSX</a> ·
 <a href="https://aum.vadim.dev/">Documentation</a> ·
 <a href="https://github.com/tekkidev/aum-vscode">Source</a>
 
@@ -46,11 +44,7 @@ Explore tool activity, token usage, latency and cache use.</p>
 API support and local text-to-speech.</p>
 
 <p>
-<a href="https://anaconda.org/conda-forge/notolog">
-  <img
-    src="https://img.shields.io/conda/dn/conda-forge/notolog?style=flat-square&amp;label=conda-forge%20downloads&amp;color=44a833"
-    alt="Notolog downloads on conda-forge">
-</a>
+<a href="https://anaconda.org/conda-forge/notolog"><img src="https://img.shields.io/conda/dn/conda-forge/notolog?style=flat-square&amp;label=conda-forge%20downloads&amp;color=44a833" alt="Notolog downloads on conda-forge"></a>
 </p>
 
 <a href="https://notolog.app">Documentation</a> ·
@@ -66,11 +60,7 @@ API support and local text-to-speech.</p>
 verification and Ubuntu PPA publishing.</p>
 
 <p>
-<a href="https://launchpad.net/~notolog/+archive/ubuntu/ppa/+packages">
-  <img
-    src="https://img.shields.io/badge/Ubuntu-PPA-E95420?style=flat-square&amp;logo=ubuntu&amp;logoColor=white"
-    alt="Notolog Ubuntu PPA on Launchpad">
-</a>
+<a href="https://launchpad.net/~notolog/+archive/ubuntu/ppa/+packages"><img src="https://img.shields.io/badge/Ubuntu-PPA-E95420?style=flat-square&amp;logo=ubuntu&amp;logoColor=white" alt="Notolog Ubuntu PPA on Launchpad"></a>
 </p>
 
 <a href="https://github.com/notolog/notolog-deb">Source</a> ·
@@ -87,11 +77,7 @@ verification and Ubuntu PPA publishing.</p>
 calls, latency and token measurements.</p>
 
 <p>
-<a href="https://pypi.org/project/mcpstat/">
-  <img
-    src="https://img.shields.io/pypi/v/mcpstat?style=flat-square"
-    alt="mcpstat version on PyPI">
-</a>
+<a href="https://pypi.org/project/mcpstat/"><img src="https://img.shields.io/pypi/v/mcpstat?style=flat-square" alt="mcpstat version on PyPI"></a>
 </p>
 
 <a href="https://mcpstat.vadim.dev">Documentation</a> ·
@@ -103,14 +89,10 @@ calls, latency and token measurements.</p>
 <h3><a href="https://github.com/tekkidev/mcpstat-vscode">mcpstat for VS Code</a></h3>
 
 <p>Explore your server's statistics inside the editor, with handler
-filters, usage comparisons and session activity graphs.</p>
+filters, usage comparisons and activity graphs.</p>
 
 <p>
-<a href="https://marketplace.visualstudio.com/items?itemName=vadikus.mcpstat-dashboard">
-  <img
-    src="https://img.shields.io/badge/VS%20Marketplace-Install-7c3aed?style=flat-square"
-    alt="Install from Visual Studio Marketplace">
-</a>
+<a href="https://marketplace.visualstudio.com/items?itemName=vadikus.mcpstat-dashboard"><img src="https://img.shields.io/badge/VS%20Marketplace-Install-7c3aed?style=flat-square" alt="Install from Visual Studio Marketplace"></a>
 </p>
 
 <a href="https://marketplace.visualstudio.com/items?itemName=vadikus.mcpstat-dashboard">Install extension</a> ·
